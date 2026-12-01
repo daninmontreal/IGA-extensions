@@ -1,0 +1,336 @@
+/* IGA 订场助手 — injected panel styles.
+   Every selector is scoped under #iga-panel-root so the host page's
+   styles are never affected. */
+
+#iga-panel-root {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 2147483647;
+  width: 360px;
+  max-width: calc(100vw - 24px);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #1a1a1a;
+}
+
+#iga-panel-root.iga-hidden,
+#iga-panel-root .iga-hidden {
+  display: none !important;
+}
+
+#iga-panel-root * {
+  box-sizing: border-box;
+}
+
+#iga-panel-root .iga-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.30);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 14px 16px 12px;
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+#iga-panel-root .iga-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+#iga-panel-root .iga-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#iga-panel-root .iga-mini-btn {
+  background: #f1f3f4;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 2px 8px;
+  margin-left: 6px;
+}
+
+#iga-panel-root .iga-mini-btn:hover {
+  background: #e8eaed;
+}
+
+#iga-panel-root .iga-login {
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f6f8fa;
+  margin-bottom: 10px;
+}
+
+#iga-panel-root .iga-login-ok {
+  background: #e8f7ee;
+  color: #137333;
+}
+
+#iga-panel-root .iga-login-bad {
+  background: #fce8e9;
+  color: #a50e0e;
+}
+
+#iga-panel-root .iga-handoff {
+  background: #e8f7ee;
+  border: 1px solid #34a853;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+#iga-panel-root .iga-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+#iga-panel-root .iga-row > label {
+  flex: 0 0 86px;
+  font-size: 13px;
+  color: #3c4043;
+}
+
+#iga-panel-root .iga-row input[type="date"],
+#iga-panel-root .iga-row input[type="number"],
+#iga-panel-root .iga-row select {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 6px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+#iga-panel-root .iga-row-2col {
+  gap: 12px;
+}
+
+#iga-panel-root .iga-row-2col > span {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+#iga-panel-root .iga-row-2col label {
+  font-size: 13px;
+  color: #3c4043;
+  white-space: nowrap;
+}
+
+#iga-panel-root .iga-row-2col input[type="time"],
+#iga-panel-root .iga-row-2col select {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 6px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+#iga-panel-root .iga-static {
+  font-weight: 600;
+}
+
+#iga-panel-root .iga-j2-wrap {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+
+#iga-panel-root .iga-j2-wrap select {
+  flex: 1;
+  min-width: 0;
+}
+
+#iga-panel-root .iga-clock {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-variant-numeric: tabular-nums;
+  margin: 8px 0 10px;
+}
+
+#iga-panel-root .iga-start-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  background: #2e9e4f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#iga-panel-root .iga-start-btn:disabled {
+  background: #9e9e9e;
+  cursor: default;
+}
+
+#iga-panel-root .iga-stop-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  background: #d93025;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#iga-panel-root .iga-adv {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+#iga-panel-root .iga-adv summary {
+  cursor: pointer;
+  color: #3c4043;
+}
+
+#iga-panel-root .iga-status {
+  margin: 8px 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 18px;
+}
+
+#iga-panel-root .iga-status-ok { color: #137333; }
+#iga-panel-root .iga-status-warn { color: #b06000; }
+#iga-panel-root .iga-status-bad { color: #a50e0e; }
+
+#iga-panel-root .iga-log {
+  background: #f6f8fa;
+  border: 1px solid #e8eaed;
+  border-radius: 8px;
+  height: 150px;
+  overflow-y: auto;
+  padding: 8px 10px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ---------- spending stats ---------- */
+
+#iga-panel-root .iga-stats-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #17456e;
+  background: #eef4fb;
+  border: 1px solid #c7d7e8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#iga-panel-root .iga-stats-btn:hover {
+  background: #e0ecf8;
+}
+
+#iga-panel-root .iga-stats {
+  margin-top: 8px;
+}
+
+#iga-panel-root .iga-stats-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+#iga-panel-root .iga-stats-controls label {
+  font-size: 13px;
+  color: #3c4043;
+}
+
+#iga-panel-root .iga-stats-controls select {
+  padding: 4px 6px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+#iga-panel-root .iga-stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+#iga-panel-root .iga-stats-table th,
+#iga-panel-root .iga-stats-table td {
+  padding: 4px 6px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#iga-panel-root .iga-stats-table th:first-child,
+#iga-panel-root .iga-stats-table td:first-child {
+  text-align: left;
+  padding-left: 2px;
+}
+
+#iga-panel-root .iga-stats-table th {
+  background: #f1f3f4;
+  border-bottom: 1px solid #dadce0;
+  font-weight: 600;
+  color: #3c4043;
+}
+
+#iga-panel-root .iga-stats-table td {
+  border-bottom: 1px solid #eef1f3;
+}
+
+#iga-panel-root .iga-stats-table .iga-stats-total-row td {
+  font-weight: 700;
+  border-top: 2px solid #9aa0a6;
+  border-bottom: none;
+}
+
+#iga-panel-root .iga-stats-msg {
+  font-size: 13px;
+  color: #3c4043;
+  padding: 6px 2px;
+}
+
+#iga-panel-root .iga-stats-msg-bad {
+  color: #a50e0e;
+}
+
+#iga-panel-root .iga-stats-caveat {
+  font-size: 11px;
+  color: #80868b;
+  line-height: 1.5;
+  margin-top: 6px;
+}
